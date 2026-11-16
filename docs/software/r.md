@@ -174,6 +174,7 @@ If your research requires CRAN or Bioconductor packages that are not currently a
 
 ## Related Documentation
 
+- [RStudio IDE](r-studio.md) — Integrated development environment for R on Glasgow TRE workstations.
 - [Python Core](python-core.md) — Python runtime and package management with Astral `uv`.
 - [JupyterLab StandAlone](jupyter.md) — Interactive notebook environment supporting both Python and R kernels.
 - [LibreOffice](libreoffice.md) — Tabular spreadsheet viewing for quick data inspection.
