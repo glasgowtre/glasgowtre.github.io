@@ -1,4 +1,4 @@
-# [DRAFT] How to connect to GlasgowTRE secure VPN and workstation 
+# How to connect to GlasgowTRE secure VPN and workstation 
 
 ## Objective
 
